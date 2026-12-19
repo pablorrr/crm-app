@@ -50,7 +50,7 @@ NexoraDesk CRM currently requires manual installation.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/nexoradesk-crm.git
+git clone https://github.com/pablorrr/nexoradesk-crm.git
 cd nexoradesk-crm
 ```
 
@@ -105,13 +105,15 @@ npm install
 
 ### 8. Build frontend assets
 
+For local development, start the Vite development server:
+
 ```bash
-npm run build
+npm run dev
 ```
 
 ### 9. Start the application
 
-For local development:
+Open a new terminal window and run:
 
 ```bash
 php artisan serve
@@ -123,19 +125,17 @@ Open the application in your browser:
 http://127.0.0.1:8000
 ```
 
-## Development
+### Login Information
 
-For frontend development with Vite:
+To log in, use any email address listed in the `users` database table.
 
-```bash
-npm run dev
+The default test password is:
+
+```text
+password
 ```
 
-To rebuild production assets:
-
-```bash
-npm run build
-```
+Alternatively, you can use the **Create Account** link on the login page to register a new account.
 
 ## Project Status
 
