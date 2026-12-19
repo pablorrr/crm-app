@@ -50,7 +50,7 @@ NexoraDesk CRM currently requires manual installation.
 Clone the repository:
 
 ```bash
-git clone https://github.com/pablorrr/nexoradesk-crm.git
+git clone https://github.com/YOUR_USERNAME/nexoradesk-crm.git
 cd nexoradesk-crm
 ```
 
@@ -101,6 +101,12 @@ php artisan db:seed
 
 ```bash
 npm install
+```
+
+If npm reports vulnerabilities and recommends running `npm audit fix`, execute the following command:
+
+```bash
+npm audit fix
 ```
 
 ### 8. Build frontend assets
